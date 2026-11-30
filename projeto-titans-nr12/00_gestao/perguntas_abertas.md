@@ -22,3 +22,11 @@
 16. Quem edita os vídeos e diagrama os carrosséis (grupo ou Titans)?
 17. A Titans pode citar "mandarim" ou prefere "outro idioma"?
 18. Qual é a capacidade mensal de diagnósticos e projetos (um único responsável técnico assina)? Sem isso, não impulsionar C8, C9 e V3.
+
+## Novas (Etapas 11 a 16) — 30/11/2026
+14. **Preço, escopo e prazo do Diagnóstico NR-12.** Aguardando resposta do Prof. Leandro (decisão 14).
+15. Qual a capacidade mensal de projetos do responsável técnico? (freio de qualquer campanha real)
+16. Quem responde o lead e em quanto tempo? (SLA do funil, Etapa 14)
+17. Existem logo vetorial, cor oficial e fotos liberadas para anúncio e apresentação comercial?
+18. Qual o domínio do novo site e quando a landing será publicada? (hoje o roadmap cita 404)
+19. A landing pode receber o parâmetro `?origem=importada` para pré-selecionar o campo "Origem da máquina"? (ajuste para o prompt v5)
