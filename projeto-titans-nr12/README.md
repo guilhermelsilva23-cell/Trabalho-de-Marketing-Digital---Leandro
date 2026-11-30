@@ -8,6 +8,14 @@ Documentação científica e empresarial do trabalho, organizada para virar arti
 | 02_etapas | Aplicada | Uma nota por etapa do PDF (16 etapas) |
 | 03_artigo | Publicação | Estrutura IMRaD e argumento econômico |
 | 04_dados_e_evidencias | Evidência | Dados validados, entrevista com especialista, simulação exploratória (MiroFish) |
+| 05_prompts_ferramentas | Site | Prompts e resultados da criação do site (Lovable) |
+| 06_conteudo_e_criativos | Conteúdo | Etapas 9 e 10: calendário, posts, artes e roteiros de vídeo |
+| 07_midia_paga | Mídia | Etapa 11: plano, criativos, rotina de otimização e simulação dos R$ 1.000 |
+| 08_campanha_e_landing | Campanha | Etapas 12 e 13: campanha digital, landing e teste A/B |
+| 09_funil | Vendas | Etapa 14: funil de marketing e vendas |
+| 10_apresentacao_comercial | Vendas | Etapa 15: deck comercial |
+| 11_kpis_e_medicao | Medição | Etapa 16: KPIs, rastreamento e painel |
+| 12_entrega_final | Entrega | Matriz dos 26 entregáveis e apresentação final |
 | 05_prompts_ferramentas | Ferramentas | Prompts e resultados do protótipo do site |
 | 06_conteudo_e_criativos | Execução | Calendário, posts finalizados, artes e roteiros de vídeo (Etapas 9 e 10) |
 
@@ -22,3 +30,5 @@ Regra: nenhum número entra no texto final sem linha em 00_gestao/fontes_e_valid
 | **[S]** | Resultado de simulação exploratória (agentes de IA) | Só gera hipóteses e testa mensagens; nunca prova |
 | **[L]** | Lacuna de dado | A coletar |
 | **[C]** | Resultado de campanha própria (mídia paga) | Evidência real do projeto |
+
+Índice dos entregáveis: `00_gestao/matriz_entregaveis_26.md`. Esquema de pastas e ordem de desenvolvimento: `00_gestao/esquema_de_pastas.md`.
