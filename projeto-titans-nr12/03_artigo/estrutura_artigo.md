@@ -1,7 +1,7 @@
 # Estrutura do artigo (IMRaD + viés econômico)
 1. Título provisório: _____
 2. Resumo / Abstract / Palavras-chave
-3. Introdução: problema (máquinas importadas e NR-12), lacuna, pergunta, objetivo
+3. Introdução: problema (segurança de máquinas e NR-12, com máquinas importadas como campanha dentro da oferta geral), lacuna, pergunta, objetivo
 4. Referencial teórico: marketing B2B industrial; funil e geração de leads; segurança de máquinas (NR-12, ISO 12100, ISO 13849); economia da conformidade
 5. Método: estudo de caso único (Titans), pesquisa de mercado, benchmarking, análise de dados, experimento de mídia
 6. Resultados: posicionamento, personas, SEO, campanha, KPIs

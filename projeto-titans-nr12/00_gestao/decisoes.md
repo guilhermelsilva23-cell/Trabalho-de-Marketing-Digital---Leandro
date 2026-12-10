@@ -1,7 +1,7 @@
 # Registro de decisões
 Formato: **Decisão** | **Alternativas consideradas** | **Justificativa** | **Data**
 
-1. Tema do grupo = NR-12 (Grupo 4 do PDF), com recorte em máquinas importadas. Justificativa: _escreva com suas palavras_.
+1. **REVISADA em 08/12/2026 (ver decisão 13).** Tema do grupo = NR-12 (Grupo 4 do PDF). A redação original dizia "com recorte em máquinas importadas"; o recorte exclusivo foi substituído por **oferta geral de segurança de máquinas e adequação à NR-12, com máquinas importadas como campanha (gancho)**. Justificativa: _escreva com suas palavras_.
 
 2. **Escopo = somente NR-12.** Retrofit e automação (ideia do professor para uma segunda fase) ficam estacionados. Alternativa: manter como cross-sell. Justificativa: foco e profundidade. Data: 26/10/2026. Reavaliar ao final do ciclo 3.
 
@@ -28,3 +28,5 @@ Formato: **Decisão** | **Alternativas consideradas** | **Justificativa** | **Da
 13. **"Máquinas importadas" é campanha dentro da oferta geral (hook), não o recorte único. FECHADA.** É a proposta 11 do `registro_de_alteracoes_etapas_2_a_5_v3.md`, agora aceita. Alternativa: recorte exclusivo. Justificativa: H1 tem apoio qualitativo [E] e de contexto [F21], mas falta evidência de que máquinas importadas chegam sem adequação. Consequências: frase B (Etapa 4) fica ativa na campanha; **revisar a decisão 1 e a pergunta central em `hipoteses_de_pesquisa.md`**, que ainda falam em "recorte em máquinas importadas". Data: 30/11/2026.
 
 14. **EM ABERTO: preço, escopo e prazo do Diagnóstico NR-12.** O Prof. Leandro ainda não respondeu. Alternativas: gratuito, ~R$ 200 [E08], valor intermediário (modelo híbrido proposto na Etapa 4, seção 3). Regra provisória: **nenhum anúncio, post ou slide cita preço ou "gratuito"**; a landing e o deck mantêm `[PREENCHER]`; a simulação S03 compara os três cenários. Decidir antes de qualquer uso real. Data: 30/11/2026.
+
+15. **Etapa 1 reclassificada como Parcial e reescrita em v3 (revisão de precisão).** O fluxo de seis fases passa a ser tratado como **proposta de serviço [P]** até a Titans confirmar o que executa; "laudo com ART", "um único responsável técnico" e "manual em português" passam a ter redação condicional; entregáveis, benefícios e o que não se promete ficam separados; aplicações prioritárias reduzidas a três sustentadas por relato. Alternativa: manter a v2. Justificativa: a v2 afirmava como capacidade da Titans o que ainda era proposta do grupo. Consequência: os entregáveis 01 e 02 só ficam "Prontos" após confirmação da Titans e revisão técnica do Leandro. Data: 08/12/2026.

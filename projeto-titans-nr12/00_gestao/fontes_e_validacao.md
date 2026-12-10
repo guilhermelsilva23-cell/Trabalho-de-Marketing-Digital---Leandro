@@ -54,7 +54,14 @@ Status: **VALIDADO** | **CORRIGIDO** (o rascunho estava impreciso) | **A VALIDAR
 | F7 | ABIMAQ — materiais sobre NR-12 | https://abimaq.org.br//wp-content/uploads/2024/02/2024020350217001707249048.pdf |
 | F8 | Portaria MTE nº 104/2026 (NR-28) | https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2026-1/portaria-mte-no-104-altera-da-nr-28.pdf |
 | F9 | Sebrae — escopo "Adequação à NR-12" | https://datasebrae.com.br/wp-content/uploads/2023/04/Adequacao-a-NR-12-Seguranca-no-Trabalho-em-Maquinas-e-Equipamentos-SST35019-3.pdf |
+| F10 | Texto consolidado da NR-12 (gov.br), itens 12.1.2, 12.1.3, 12.1.4, 12.1.9.2, 12.1.11, 12.5.2, 12.12.4, 12.13.2, 12.15.2 (lido em 12/11/2026, conforme `relatorio_de_validacao.md`) | **[L] link a preencher** |
+| F16 | CANPAT 2024 (MTE), lançada em 18/04/2024; dado de 60.979 acidentes típicos em 2021 | **[L] link a preencher** |
+| F19 | Portaria MTE nº 1.758/2026, de 30/09/2026 (atualização das tabelas de infração da NR-28, inclui a NR-12) | **[L] link a preencher** |
+| F20 | Normas técnicas chinesas de segurança de máquinas (GB/T 8196-2018, GB/T 18831, GB 15760) | **[L] link a preencher** |
+| F21 | ABIMAQ via imprensa: participação da China nas importações de máquinas e importados no consumo (fonte setorial interessada) | **[L] link a preencher** |
 | S1 | Site da Titans (leitura de 23/11/2026) | https://titanssolucoes.com.br/ |
 | S2 | Prints de Instagram e LinkedIn enviados pelo grupo (23/11/2026) | `04_dados_e_evidencias/redes_sociais_titans.md` |
 
 Observação: várias fontes são secundárias (portais e reportagens). **Para o artigo, trocar por fonte primária** (DOU/gov.br).
+
+**Pendência de 08/12/2026:** os códigos F12, F13, F14, F15, F17 e F18 também são citados em outros arquivos (`etapa_02.md`, `dados_validados.md`, `relatorio_de_validacao.md`) e **não têm linha nesta tabela**. As linhas de F10, F16, F19, F20 e F21 acima foram criadas a partir do uso nesses arquivos; os links precisam ser preenchidos por quem consultou a fonte.
