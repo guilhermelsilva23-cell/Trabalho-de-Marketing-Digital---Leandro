@@ -1,6 +1,6 @@
 # Etapa 4 — Transformar competência em produto (NR-12)
 
-**Status:** [x] desenvolvida (v3, 19/11/2026) — revisada com a entrevista do professor e a validação de 12/11. Prazo, limites de escopo e credenciais ainda a confirmar.
+**Status:** [x] desenvolvida (v4, 10/12/2026) — v3 alinhada à decisão 13 e aos desdobramentos das etapas 6–16. Prazo, limites de escopo, capacidade e credenciais ainda a confirmar.
 **Entregáveis do PDF:** 06 (proposta de posicionamento) e 08 (proposta de valor)
 **Marcadores:** `[PREENCHER]` = dado que só a Titans tem · [E] relato do professor (E01…E18) · [F] fato com fonte
 
@@ -18,7 +18,7 @@ Cada degrau tem entrega própria e pode ser contratado isoladamente. O primeiro 
 | 4 | **Adequação** | Implanta fisicamente | Máquina adequada |
 | 5 | **Validação e Documentação** | Fecha com laudo, ART, manual e capacitação | Relatório de validação e pacote documental |
 | Pacote | **Titans NR-12 Completo** | Degraus 1 a 5 com um responsável técnico | Todas as entregas |
-| Campanha | **Check-up NR-12 para Máquina Importada** | Degrau 1 com foco em importadas (**hipótese H1; só se a decisão 11 for aceita**) | Análise documental + inspeção + lista de não conformidades + estimativa |
+| Campanha | **Check-up NR-12 para Máquina Importada** | Degrau 1 com foco em importadas, usado como gancho dentro da oferta geral (decisão 13) | Análise documental + inspeção + lista de não conformidades + estimativa |
 
 **Restrição de capacidade:** quem assina é uma única pessoa [E06]. A escada precisa de um limite de projetos por mês antes de qualquer escala de mídia (pergunta 13 de `perguntas_abertas.md`).
 
@@ -56,7 +56,7 @@ O professor já pratica um modelo híbrido [E08], mais próximo da realidade que
 | Isento em projeto grande ou cliente atual | [E08] |
 | Cobra quando o cliente parece querer só aprender a fazer sozinho | [E08] |
 
-**Proposta 13 em `00_gestao/decisoes.md`:** adotar o híbrido como base, **com critérios escritos** (o que é "projeto grande", como tratar lead novo da campanha). A Prisma é gratuita (Etapa 3), por isso a diferença de modelo deve ser comunicada com o entregável do diagnóstico, não com o preço.
+**Decisão 14 em `00_gestao/decisoes.md`:** o preço, o escopo final e o prazo do diagnóstico continuam em aberto. A referência operacional é o modelo híbrido relatado em [E08]. Os critérios escritos para projeto grande e lead novo ainda precisam ser definidos. A Prisma é gratuita (Etapa 3), por isso a diferença deve ser comunicada pelo entregável do diagnóstico, não por uma promessa de preço.
 
 **Teste (H2):** comparar as duas ofertas na landing (gratuito x ~R$ 200 x intermediário), em simulação [S] (rodada S03) e depois na campanha real [C]. Com R$ 1.000 de mídia a amostra será pequena: resultado **indicativo**.
 
@@ -68,7 +68,7 @@ O professor já pratica um modelo híbrido [E08], mais próximo da realidade que
 |---|---|---|
 | **A (recomendada, marca-guarda-chuva)** | **Segurança de máquinas tratada como engenharia: do diagnóstico ao laudo, assinado por engenheiro mestre e doutor em segurança do trabalho.** | 20 |
 | A (reserva, sem credencial) | Segurança de máquinas tratada como engenharia: do diagnóstico ao laudo, em um só fluxo e com responsável técnico. | 18 |
-| B (campanha de importadas; só se a decisão 11 for aceita) | Máquina importada pronta para operar com segurança: diagnóstico, projeto, adequação e laudo NR-12 em um só fluxo de engenharia. | 19 |
+| B (campanha de importadas) | Máquina importada pronta para operar com segurança: diagnóstico, projeto, adequação e laudo NR-12 em um só fluxo de engenharia. | 19 |
 | C (tom de conteúdo) | NR-12 não é papelada: é engenharia que protege pessoas e mantém a máquina produzindo. | 14 |
 | D (campanha de inércia, a testar em H3/H5) | Você já sabe qual máquina está em risco. A Titans transforma o risco em projeto, com laudo e ART. | 19 |
 
@@ -126,7 +126,16 @@ A opção A só vale depois de verificar a credencial (Lattes, CREA, exemplo de 
 
 ---
 
-## 9. Regra principal do PDF aplicada à Etapa 4
+## 9. Integração com as etapas seguintes
+
+| Desdobramento | Pasta ou etapa | Regra herdada |
+|---|---|---|
+| Página e landing | `02_etapas/etapa_06.md` e `08_campanha_e_landing/` | Apresentar o fluxo e o diagnóstico sem preço ou prazo enquanto a decisão 14 estiver aberta |
+| Conteúdo | `06_conteudo_e_criativos/` | Usar as mensagens de diagnóstico, risco, inércia e importadas, com a classificação de evidência correta |
+| Mídia | `07_midia_paga/` | Simular os R$ 1.000; não tratar previsões ou simulações como resultado de campanha |
+| Funil, vendas e KPIs | `09_funil/`, `10_apresentacao_comercial/` e `11_kpis_e_medicao/` | Medir diagnóstico, RFQ, proposta e capacidade antes de escalar |
+
+## 10. Regra principal do PDF aplicada à Etapa 4
 
 - **Por quê:** a NR-12 é 1 de 5 serviços no site, a compra é reativa [E05] e o concorrente principal é o adiamento [E14].
 - **Para quem:** gerentes e engenheiros industriais de SP e região (Etapa 5).
@@ -136,7 +145,7 @@ A opção A só vale depois de verificar a credencial (Lattes, CREA, exemplo de 
 - **Destino:** página `/adequacao-nr-12` e landing `/adequacao-nr-12/diagnostico` (decisão 3).
 - **Resultado esperado:** o diagnóstico vira a principal conversão do canal digital, medido contra o baseline de ~5 projetos em 12 meses [E07].
 
-## 10. Pendências
+## 11. Pendências
 
 - [ ] Credencial do responsável técnico: Lattes, CREA, exemplo de ART com dados ocultos
 - [ ] Prazo típico de diagnóstico, apreciação de risco e adequação

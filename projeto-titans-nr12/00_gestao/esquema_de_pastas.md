@@ -1,4 +1,4 @@
-# Esquema de pastas (30/11/2026)
+# Esquema de pastas (10/12/2026)
 
 **Lógica:** uma pasta por área de trabalho, numerada na ordem em que o projeto avança. As pastas **00 a 06** já existiam; **07 a 12** são novas e cobrem as etapas ainda sem produto (11, 12, 13, 14, 15, 16 e o entregável 26). Cada subpasta tem um `README.md` com entregável do PDF, conteúdo previsto e insumos já existentes.
 
@@ -77,6 +77,7 @@ projeto-titans-nr12/
 - Cada etapa termina com a **regra principal do PDF** (por quê → para quem → conteúdo → objetivo → investimento → destino → resultado) e uma lista de **pendências**.
 - Nenhum número entra sem linha em `00_gestao/fontes_e_validacao.md`. Dados da simulação são **[S]**, nunca [C].
 - Preço, "gratuito", multa em R$, prazo de jan/2025, "mestres e doutores" e "case de sucesso" seguem proibidos (Etapa 4, seção 6).
+- As notas oficiais das etapas 2–5 são `02_etapas/etapa_02.md` a `02_etapas/etapa_05.md`; o histórico consolidado está em `00_gestao/registro_de_alteracoes_etapas_2_a_5_v4.md`.
 
 ## Limpeza pendente (não feita automaticamente)
 A pasta interna `projeto-titans-nr12/projeto-titans-nr12/` tem versões antigas "não iniciada" das etapas. Os quatro arquivos que só existiam lá (`perguntas_bloqueantes.md`, `matriz_hipoteses_perguntas.md`, `matriz_diferencial_prova.md`, `protocolo_coleta_benchmark.md`) **já foram copiados** para a pasta principal. Depois de conferir, mover a pasta interna para `99_arquivo_duplicado/` ou apagá-la.

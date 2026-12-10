@@ -1,6 +1,6 @@
 # Etapa 5 — Personas B2B (NR-12)
 
-**Status:** [x] desenvolvida (v3, 19/11/2026) — **hipóteses a validar**. Revisada com a entrevista do professor. O método de validação mudou (seção 5).
+**Status:** [x] desenvolvida (v4, 10/12/2026) — **hipóteses a validar**. Alinhada à decisão 13, ao canal atual de indicação e ao funil desenvolvido nas etapas 6–16. O método de validação permanece o da seção 5.
 **Entregável do PDF:** 07 (3 personas B2B)
 **Observação de método:** os nomes são ilustrativos. Cada campo é **[H]** até haver validação, salvo onde há código de evidência ([E] relato do professor, [F] fato com fonte).
 
@@ -121,11 +121,21 @@ O roteiro original (5 a 8 entrevistas com compradores de importadas) **não é v
 
 ---
 
-## 8. Regra principal do PDF aplicada à Etapa 5
+## 8. Integração com as etapas seguintes
+
+As personas não são tratadas como segmentos comprovados de mercado. Elas funcionam como hipóteses de comunicação para a página institucional, a landing, os conteúdos, os anúncios, o funil e a apresentação comercial. O canal comprovado hoje é a indicação [E16]. Google, LinkedIn, YouTube, eventos e RFQ são canais a testar.
+
+| Persona | Aplicação principal no projeto | Entregáveis relacionados |
+|---|---|---|
+| Técnica | Conteúdo técnico, busca e explicação do escopo | `06_conteudo_e_criativos/`, `07_midia_paga/` |
+| Decisora | Diagnóstico, risco priorizado e mensagem de inércia | `08_campanha_e_landing/`, `09_funil/` |
+| Compras | RFQ, proposta comparável e documentação | `10_apresentacao_comercial/`, `11_kpis_e_medicao/` |
+
+## 9. Regra principal do PDF aplicada à Etapa 5
 
 As personas definem **para quem** cada peça fala: conteúdo técnico para a Persona 1, argumento de decisão e de inércia para a Persona 2, escopo comparável para a Persona 3 (se existir). O **canal atual é a indicação** [E16]; os canais digitais são hipóteses a testar nas Etapas 7, 8 e 11.
 
-## 9. Pendências
+## 10. Pendências
 
 - [ ] Executar as frentes A e B e registrar em `entrevistas_personas.md`
 - [ ] Executar as rodadas S01 a S04 e registrar em `registro_de_rodadas.md`

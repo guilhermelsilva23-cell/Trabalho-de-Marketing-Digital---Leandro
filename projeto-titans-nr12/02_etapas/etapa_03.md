@@ -1,6 +1,6 @@
 # Etapa 3 — Benchmarking (NR-12)
 
-**Status:** [x] desenvolvida (v3, 19/11/2026) — revisada com a entrevista do professor e com a matriz diferencial × prova. Coleta de Prisma, redes e avaliações Google **ainda incompleta**.
+**Status:** [x] desenvolvida (v4, 10/12/2026) — v3 alinhada à oferta geral de NR-12, à campanha de máquinas importadas e aos desdobramentos das etapas 6–16. Coleta de Prisma, redes e avaliações Google **ainda incompleta**.
 **Entregáveis do PDF:** 04 (benchmarking de 5 empresas) e 05 (análise competitiva)
 **Método:** análise de sites e perfis públicos. "Não localizado" significa que **não foi encontrado na coleta**, e não que não exista. A coleta deve seguir o protocolo da seção 5.
 **Legenda:** [F] fato com fonte · [E] relato de especialista · [H] hipótese · `[COLETAR]` dado a coletar
@@ -16,11 +16,11 @@
 | 3 | Sulfran Automação | Distribuidora de componentes (SMC, Gefran, Kollmorgen) |
 | 4 | Tesla Automação | Origem em visão computacional e máquinas; NR-12 desde 2012 |
 | 5 | Garcia Automação | Elétrica e automação; NR-10 e NR-12 como conformidade |
-| 6 (proposta) | **Prisma (SP)** | Engenharia NR-12; diagnóstico gratuito via WhatsApp e SEO local (segundo o rascunho da Etapa 2) |
+| 6 | **Prisma (SP)** | Engenharia NR-12; diagnóstico gratuito via WhatsApp e SEO local (segundo o rascunho da Etapa 2) |
 
 **Comentário de método:** a Sulfran é distribuidora e informa pouco sobre NR-12; serve como referência de parcerias e treinamento. A Prisma é a mais parecida com a porta de entrada da Titans, **mas com modelo diferente**: gratuito, enquanto a Titans pratica um modelo híbrido (visita de ~R$ 200, isenta em projeto grande ou cliente atual) [E08]. A comparação deve tratar isso como diferença de modelo, não como cópia.
 
-**Proposta 12 em `00_gestao/decisoes.md`:** incluir a Prisma como 6ª empresa ou no lugar da Sulfran. Depende do professor. Os campos da Prisma seguem `[COLETAR]`.
+**Decisão de trabalho:** a Prisma entra como 6ª empresa para não eliminar a referência de distribuição e treinamento da Sulfran. Os campos da Prisma continuam `[COLETAR]` até a coleta pelo protocolo.
 
 ---
 
@@ -75,7 +75,7 @@ Na coleta, **nenhum concorrente apresentou case de NR-12** com resultado (campo 
 | **Casos de risco resolvido** | Máquinas chinesas, pós-mutilação com atuação do MTE, serra em andamento [E04][E05] | Fichas de caso, anonimizadas | **A confirmar:** vídeos e autorização escrita |
 | **Fluxo completo e visível** | Concorrentes listam serviços soltos | Página com jornada Diagnóstico → Documentação | Texto pronto (Etapas 4 e 6) |
 | **Máquinas importadas** | Casos já feitos [E10]; item 12.15.2 [F10] | Conteúdo e landing próprios | **A confirmar:** pelo menos 1 caso documentado |
-| **Diagnóstico com entregável** | Prisma é gratuita; Titans tem modelo híbrido [E08] | Diagnóstico com escopo e entrega claros | Definir limites e regra de isenção (Etapa 4) |
+| **Diagnóstico com entregável** | Prisma é gratuita; Titans tem modelo híbrido [E08] | Diagnóstico com escopo e entrega claros | Critérios do modelo híbrido ainda pendentes na Etapa 4 |
 | **Mensagem de inércia** | Nenhum concorrente analisado a usa (leitura do grupo, [H]) | M3 nas campanhas (Etapa 12) | Testar (H3, H5) |
 
 ### 3.4 Matriz diferencial × prova (a mesma regra da matriz do repositório)
@@ -140,11 +140,15 @@ Diferencial sem prova **não entra** na frase de posicionamento final.
 - [ ] Preços ou faixas (pedido de orçamento simulado, identificando-se como estudante)
 - [ ] Cases de NR-12 dos concorrentes (busca específica)
 
-## 7. Regra principal do PDF aplicada à Etapa 3
+## 7. Integração com as etapas seguintes
+
+O benchmarking alimenta a página institucional e a landing da Etapa 6, o calendário da Etapa 9, os criativos da Etapa 11, a campanha da Etapa 12 e o deck da Etapa 15. A conclusão operacional é manter a Titans na mesma régua dos concorrentes, destacar o fluxo e os entregáveis e só transformar diferenciais em promessa depois de obter prova documental em `04_dados_e_evidencias/matriz_diferencial_prova.md`.
+
+## 8. Regra principal do PDF aplicada à Etapa 3
 
 O benchmarking responde **por quê** (o que falta no site da Titans), **para quem** (o engenheiro que pesquisa antes de pedir cotação), **com qual conteúdo** (escopo técnico, fluxo, casos de risco resolvido), **levando o cliente para onde** (página NR-12 e diagnóstico) e **esperando qual resultado** (mais pedidos de diagnóstico do que o baseline atual, a medir na Etapa 16).
 
-## 8. Pendências
+## 9. Pendências
 
 - [ ] Decidir com o professor se a Prisma entra como 6ª ou substitui a Sulfran
 - [ ] Completar a coleta e atualizar os números antes da entrega final

@@ -31,4 +31,4 @@ Regra: nenhum número entra no texto final sem linha em 00_gestao/fontes_e_valid
 | **[L]** | Lacuna de dado | A coletar |
 | **[C]** | Resultado de campanha própria (mídia paga) | Evidência real do projeto |
 
-Índice dos entregáveis: `00_gestao/matriz_entregaveis_26.md`. Esquema de pastas e ordem de desenvolvimento: `00_gestao/esquema_de_pastas.md`.
+Índice dos entregáveis: `00_gestao/matriz_entregaveis_26.md`. Esquema de pastas e ordem de desenvolvimento: `00_gestao/esquema_de_pastas.md`. Histórico da revisão das etapas 2–5: `00_gestao/registro_de_alteracoes_etapas_2_a_5_v4.md`.

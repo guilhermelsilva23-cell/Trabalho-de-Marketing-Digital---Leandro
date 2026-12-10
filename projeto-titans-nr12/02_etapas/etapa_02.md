@@ -1,6 +1,6 @@
 # Etapa 2 — Pesquisa de mercado (NR-12)
 
-**Status:** [x] desenvolvida (v3, 19/11/2026) — v2 revisada com a entrevista do professor (10/11) e a validação de 12/11. Dados quantitativos de mercado ainda em coleta.
+**Status:** [x] desenvolvida (v4, 10/12/2026) — v3 alinhada à decisão 13 e aos materiais das etapas 6–16. Dados quantitativos de mercado continuam em coleta.
 **Entregável do PDF:** 03 (Pesquisa de mercado / Mapa do Mercado da Solução)
 **Legenda:** **[F]** fato com fonte · **[E]** relato de especialista (códigos E01…E18 em `04_dados_e_evidencias/entrevista_professor_leandro.md`) · **[H]** hipótese · **[S]** simulação · **[L]** lacuna
 **Fontes:** códigos `[F1]`… em `00_gestao/fontes_e_validacao.md`.
@@ -101,7 +101,7 @@ A priorização abaixo é **hipótese do grupo [H]**, com nota de 1 a 5. **As no
 | 4 | Keyword Planner e Trends: "adequação NR-12 máquina importada", "máquina chinesa NR-12" | [L] não coletado |
 | 5 | Casos da Titans (vídeos, ficha, autorização escrita) | Pendente com o professor |
 
-**Decisão provisória (proposta 11 em `00_gestao/decisoes.md`):** enquanto H1 não tiver evidência de falta de adequação, "máquinas importadas" é **campanha dentro da oferta geral**, e não o recorte único do projeto. Se o grupo aceitar, a decisão 1 e a pergunta central em `hipoteses_de_pesquisa.md` precisam ser revistas.
+**Decisão aplicada (decisão 13 em `00_gestao/decisoes.md`):** "máquinas importadas" é **campanha dentro da oferta geral**, e não o recorte único do projeto. A oferta principal continua sendo segurança de máquinas e adequação à NR-12. A hipótese H1 permanece como hipótese da campanha e não como prova do tamanho do mercado.
 
 ---
 
@@ -197,7 +197,17 @@ Referências já conhecidas, **todas [E] e não publicáveis**: ~5 projetos de N
 
 ---
 
-## 12. Regra principal do PDF aplicada à Etapa 2
+## 12. Integração com as etapas seguintes
+
+| Desdobramento | Ficheiro de continuidade | Aplicação definida |
+|---|---|---|
+| Posicionamento e produto | `02_etapas/etapa_04.md` | Diagnóstico NR-12 como porta de entrada; check-up de importadas como gancho de campanha |
+| Personas e validação | `02_etapas/etapa_05.md` | Persona técnica, decisora e compras; indicação como canal atual e canais digitais como hipóteses |
+| Página institucional e landing | `02_etapas/etapa_06.md` e `08_campanha_e_landing/` | Página geral de NR-12, com CTA para diagnóstico e RFQ |
+| Conteúdo e mídia | `06_conteudo_e_criativos/` e `07_midia_paga/` | Mensagens de risco, diagnóstico, inércia e máquina importada, sem promessas sem fonte |
+| Funil e medição | `09_funil/` e `11_kpis_e_medicao/` | Medir diagnóstico, RFQ e capacidade de entrega dentro do raio de atendimento |
+
+## 13. Regra principal do PDF aplicada à Etapa 2
 
 A pesquisa só serve se alimentar **para quem** (setores no raio de ~200 km e as três personas), **com qual conteúdo** (risco por máquina, importadas, risco resolvido), **levando o cliente para onde** (diagnóstico) e **esperando qual resultado** (mais pedidos de diagnóstico do que o baseline de ~5 projetos em 12 meses, a medir na Etapa 16).
 
@@ -210,3 +220,4 @@ A pesquisa só serve se alimentar **para quem** (setores no raio de ~200 km e as
 - [ ] Pedir ao professor: cidades dos últimos 5 projetos, prazo e capacidade
 - [ ] Obter o valor vigente das multas (Anexo I da NR-28)
 - [ ] Substituir fontes secundárias (ABIMAQ via imprensa, portais) por Comex Stat e DOU para o artigo
+- [x] Fixar máquinas importadas como campanha dentro da oferta geral (decisão 13)
