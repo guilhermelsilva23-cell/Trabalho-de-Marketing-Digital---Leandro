@@ -1,15 +1,15 @@
-# Matriz dos 26 entregáveis do PDF (30/11/2026)
+# Matriz dos 26 entregáveis do PDF (10/12/2026)
 Status: **Pronto** = redigido e revisado internamente · **Parcial** = falta dado da Titans, coleta ou revisão do Leandro · **Estrutura** = pasta criada, conteúdo a escrever.
 
 | Nº | Entregável | Etapa | Onde está | Status |
 |---|---|---|---|---|
 | 01 | Descrição técnica | 1 | `02_etapas/etapa_01_resposta.md` §10 | Parcial (correções do relatório de validação, seção 3, não aplicadas) |
 | 02 | Descrição comercial | 1 | idem §11 | Parcial |
-| 03 | Pesquisa de mercado | 2 | `02_etapas/etapa_02.md` | Parcial (Comex Stat, TAM/SAM/SOM) |
-| 04 | Benchmarking de 5 empresas | 3 | `02_etapas/etapa_03.md` | Parcial (Prisma e Titans sem coleta) |
+| 03 | Pesquisa de mercado | 2 | `02_etapas/etapa_02.md`; histórico em `00_gestao/registro_de_alteracoes_etapas_2_a_5_v4.md` | Parcial (Comex Stat, TAM/SAM/SOM) |
+| 04 | Benchmarking de 5 empresas | 3 | `02_etapas/etapa_03.md`; protocolo em `04_dados_e_evidencias/protocolo_coleta_benchmark.md` | Parcial (Prisma e Titans sem coleta) |
 | 05 | Análise competitiva | 3 | `etapa_03.md` §3 | Pronto |
-| 06 | Posicionamento | 4 | `etapa_04.md` §4 | Parcial (credencial do responsável técnico) |
-| 07 | 3 personas B2B | 5 | `etapa_05.md` | Parcial (hipóteses a validar) |
+| 06 | Posicionamento | 4 | `etapa_04.md` §4; histórico em `00_gestao/registro_de_alteracoes_etapas_2_a_5_v4.md` | Parcial (credencial do responsável técnico) |
+| 07 | 3 personas B2B | 5 | `etapa_05.md`; validação em `04_dados_e_evidencias/entrevistas_personas.md` | Parcial (hipóteses a validar) |
 | 08 | Proposta de valor | 4 | `etapa_04.md` §5 | Pronto |
 | 09 | Página da solução | 6 | `etapa_06.md`; prompt do site | Parcial (não publicada) |
 | 10 | Protótipo visual | 6 | repositório `projeto-de-site` | Parcial (sem conferência visual) |

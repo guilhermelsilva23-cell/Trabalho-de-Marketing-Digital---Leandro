@@ -19,7 +19,7 @@ Status: **VALIDADO** | **CORRIGIDO** (o rascunho estava impreciso) | **A VALIDAR
 | ART em projeto de adequação; fabricante não obrigado a laudo/ART em máquina nova | Etapa 1 | **VALIDADO** (fonte ABIMAQ) | [F7] |
 | Flexibilização de 2019 reduziu escopo | Etapa 2 | **CORRIGIDO**: houve simplificação; a CNI sustenta que sem redução de segurança | [F4] |
 | Sebraetec "faz só documentação" | Etapa 2 | **A VALIDAR**: edital localizado inclui levantamento de necessidades de adequação e emissão de ART | [F9] |
-| Campanha nacional do MTE em 2024 | Etapa 2 | **A VALIDAR** | Sem fonte localizada |
+| Campanha nacional do MTE em 2024 | Etapa 2 | **VALIDADO** | CANPAT 2024, tema Segurança em Máquinas e Equipamentos; código [F16] |
 | NR-12 sem isenção para ME/MEI | Etapa 1.1 | **A VALIDAR** | Conferir texto vigente |
 | Titans fundada em 2017; mestres/doutores; clientes Bombril, Cargill, CCR, CGR, DGS | Site da Titans (versão antiga) | **A VALIDAR** com o professor | Site de 23/11/2026 confirma 2017, mestres e doutores; clientes listados: Cargill, CCR, DGS, Hydac, Graneisa |
 | Empresas compram máquinas da China sem adequação à NR-12 | Conversa com o professor | **HIPÓTESE** | Plano em Etapa 2, seção 5 |
@@ -64,4 +64,4 @@ Status: **VALIDADO** | **CORRIGIDO** (o rascunho estava impreciso) | **A VALIDAR
 
 Observação: várias fontes são secundárias (portais e reportagens). **Para o artigo, trocar por fonte primária** (DOU/gov.br).
 
-**Pendência de 08/12/2026:** os códigos F12, F13, F14, F15, F17 e F18 também são citados em outros arquivos (`etapa_02.md`, `dados_validados.md`, `relatorio_de_validacao.md`) e **não têm linha nesta tabela**. As linhas de F10, F16, F19, F20 e F21 acima foram criadas a partir do uso nesses arquivos; os links precisam ser preenchidos por quem consultou a fonte.
+**Pendência de 10/12/2026:** os códigos F12, F13, F14, F15, F17 e F18 também são citados em outros arquivos (`etapa_02.md`, `dados_validados.md`, `relatorio_de_validacao.md`) e **não têm linha nesta tabela**. As linhas de F10, F16, F19, F20 e F21 acima foram criadas a partir do uso nesses arquivos; os links precisam ser preenchidos por quem consultou a fonte. A consolidação das etapas 2–5 está em `registro_de_alteracoes_etapas_2_a_5_v4.md`.

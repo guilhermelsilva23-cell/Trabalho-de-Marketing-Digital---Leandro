@@ -1,6 +1,8 @@
 # Registro de alterações — Etapas 2 a 5 (v2 de 09/11 para v3 de 19/11/2026)
 Cada linha diz **o que mudou**, **em qual arquivo** e **a origem**.
 
+> **Registo histórico:** esta versão foi substituída pela consolidação v4 de 10/12/2026, disponível em `00_gestao/registro_de_alteracoes_etapas_2_a_5_v4.md`. Os ficheiros canónicos atuais são `02_etapas/etapa_02.md` a `etapa_05.md`.
+
 | Arquivo | Alteração | Origem |
 |---|---|---|
 | `etapa_02.md` | Campanha do MTE de [H] para [F] (CANPAT 2024); acrescentados 60.979 acidentes em 2021, 12.15.2, exceções 12.1.3/12.1.4, dados de importação [F21] | `relatorio_de_validacao.md` §1 e §2 |
