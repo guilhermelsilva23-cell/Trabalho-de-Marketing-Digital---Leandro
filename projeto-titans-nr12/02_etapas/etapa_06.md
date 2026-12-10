@@ -81,3 +81,9 @@ Quem já conhece a Titans e quer cotar entra pelo botão "Envie sua RFQ" (Person
 - [ ] Obter cases e fotos autorizados
 - [ ] Confirmar a equipe (mestres e doutores) e o que é feito internamente
 - [ ] Revisar a página com um engenheiro da Titans (argumentos técnicos)
+
+## 9. Revisão de integração v2 (10/12/2026)
+
+A página passa a ser a origem do percurso que termina no funil da Etapa 14 e na medição da Etapa 16. O CTA de diagnóstico deve conservar UTMs; o CTA de RFQ atende quem já está em modo de compra. A publicação continua bloqueada por domínio, contactos, política, cases, capacidade e revisão técnica.
+
+**Ficheiros afectados:** `08_campanha_e_landing/02_landing/briefing_landing_diagnostico.md`, `09_funil/01_mapa_do_funil/mapa_funil_nr12.md` e `11_kpis_e_medicao/02_plano_de_medicao/plano_rastreamento.md`.

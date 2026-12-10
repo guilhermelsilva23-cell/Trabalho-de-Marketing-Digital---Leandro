@@ -1,6 +1,5 @@
-# Etapa 16 — KPIs
+# Etapa 16 — KPIs e medição
 
-**Entregável(is) do PDF:** 24  
-**Conteúdo previsto:** Mínimo de 8 KPIs ligados a lead → RFQ → proposta → venda, plano de rastreamento e modelo de painel.
+**Status:** [x] modelo integrado em v2, 10/12/2026. Baseline digital, metas e receita por origem serão preenchidos após instrumentação e dados reais.
 
-**Status:** estrutura criada em 30/11/2026.
+A etapa cobre KPIs do lead à venda, UTMs/eventos, dashboard e regra de leitura. Ver `02_etapas/etapa_16.md`.

@@ -1,6 +1,5 @@
 # Etapa 14 — Funil de marketing e vendas
 
-**Entregável(is) do PDF:** 23  
-**Conteúdo previsto:** Caminho do anúncio ao pedido, com dono, prazo e indicador em cada passo.
+**Status:** [x] funil integrado e operacional em v2, 10/12/2026.
 
-**Status:** estrutura criada em 30/11/2026.
+Mapa, qualificação, premissas e diagrama estão preenchidos. SLAs posteriores à triagem, capacidade e taxas reais continuam `[PREENCHER]` pela Titans.

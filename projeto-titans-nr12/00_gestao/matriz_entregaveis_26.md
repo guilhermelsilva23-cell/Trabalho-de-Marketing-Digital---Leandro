@@ -23,11 +23,11 @@ Status: **Pronto** = redigido e revisado internamente · **Parcial** = falta dad
 | 18 | 3 roteiros de vídeo curto | 10 | `06_.../04_videos/` | Pronto |
 | 19 | 1 roteiro de vídeo técnico | 10 | `06_.../04_videos/video_tecnico_01_roteiro.md` | Pronto |
 | 20 | Plano de mídia paga | 11 | `07_midia_paga/` | **Pronto como simulação** (decisão 12) |
-| 21 | Campanha digital | 12 | `08_campanha_e_landing/01_campanha/` | Estrutura |
-| 22 | Landing page | 13 | `etapa_13.md`; `08_.../02_landing/` | Parcial |
-| 23 | Funil de marketing e vendas | 14 | `09_funil/` | Estrutura |
-| 24 | KPIs (mín. 8) | 16 | `11_kpis_e_medicao/` | Estrutura |
-| 25 | Apresentação comercial | 15 | `10_apresentacao_comercial/` | Estrutura |
+| 21 | Campanha digital | 12 | `08_campanha_e_landing/01_campanha/campanha_digital.md` | Pronto como plano; activação pendente |
+| 22 | Landing page | 13 | `etapa_13.md`; `08_campanha_e_landing/02_landing/briefing_landing_diagnostico.md` | Parcial (protótipo; publicação e dados da Titans) |
+| 23 | Funil de marketing e vendas | 14 | `09_funil/` e `etapa_14.md` | Pronto como modelo; SLAs/taxas pendentes |
+| 24 | KPIs (mín. 8) | 16 | `11_kpis_e_medicao/` e `etapa_16.md` | Pronto como modelo; baseline pendente |
+| 25 | Apresentação comercial | 15 | `10_apresentacao_comercial/` e `etapa_15.md` | Pronto como roteiro; deck/activos pendentes |
 | 26 | Apresentação final | — | `12_entrega_final/` | Estrutura |
 
 ## Pesos de avaliação (PDF) e onde o grupo ainda perde nota

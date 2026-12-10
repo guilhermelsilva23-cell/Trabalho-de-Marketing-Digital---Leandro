@@ -21,3 +21,7 @@
 - [ ] Definir preço e prazo do diagnóstico com a Titans
 - [ ] Case autorizado (ou manter o bloco oculto)
 - [ ] Ligar a campanha (Etapa 12) e a mídia (Etapa 11) a esta página
+
+## 3. Revisão de integração v2 (10/12/2026)
+
+A landing é o ponto de conversão da campanha e a primeira entrada do funil. Antes de publicar, ligar aviso de lead, política, preço/prazo, domínio e eventos. Depois da publicação, testar uma submissão real controlada e verificar a passagem da UTM até ao registo comercial.

@@ -90,3 +90,9 @@ Observações:
 - [ ] Verificar a indexação do site atual
 - [ ] Confirmar o domínio do novo site e aplicar canonical e sitemap absolutos
 - [ ] Após publicar, inspecionar a URL no Search Console e conferir que o texto está no HTML
+
+## 8. Revisão de integração v2 (10/12/2026)
+
+A estratégia SEO passa a alimentar a página-pilar, a landing de campanha e os vídeos; volume de busca continua não colectado. As metas de tráfego e conversão não serão inventadas: entram no dashboard da Etapa 16 depois de Search Console/GA4.
+
+**Ficheiros afectados:** `08_campanha_e_landing/01_campanha/campanha_digital.md` e `11_kpis_e_medicao/02_plano_de_medicao/plano_rastreamento.md`.

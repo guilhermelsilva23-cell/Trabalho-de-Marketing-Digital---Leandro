@@ -63,3 +63,7 @@ Concentrar em **Google Search** (R$ 600: quem já procura), testar a mensagem de
 - [ ] Capacidade mensal da Titans (freio R16)
 - [ ] Decidir se LinkedIn Ads entra caso a verba vire real
 - [ ] Rodar as 3 semanas simuladas e preencher o relatório
+
+## 7. Revisão de integração v2 (10/12/2026)
+
+O plano é a camada de aquisição do funil: só deve ser activado depois do checklist da Etapa 12/13 e com capacidade definida. Os resultados simulados alimentam decisões de desenho, não conclusões de mercado. O KPI de optimização é CPL de lead qualificado, ligado a RFQ/proposta na Etapa 16.

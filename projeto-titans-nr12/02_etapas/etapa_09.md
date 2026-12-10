@@ -94,3 +94,9 @@ Nenhum post traz preço, prazo, valor de multa ou nome de cliente.
 - [ ] Definir a capacidade mensal antes de impulsionar C8 e C9
 - [ ] Decidir se o teste H3 (versão B) será executado
 - [ ] Atualizar a Etapa 8: o ritmo passa de 4 para 5 semanas
+
+## 8. Revisão de integração v2 (10/12/2026)
+
+Os 10 conteúdos agora têm destino explícito no percurso da campanha, critério de qualificação no funil e KPI no dashboard. Os quatro posts prontos continuam dependentes de aprovação técnica; os seis em esboço não devem ser tratados como publicados.
+
+**Ficheiros afectados:** `09_funil/02_qualificacao_e_vendas/roteiro_qualificacao.md` e `11_kpis_e_medicao/03_dashboard/modelo_dashboard.md`.

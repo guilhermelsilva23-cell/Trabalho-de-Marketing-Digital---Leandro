@@ -1,6 +1,7 @@
 # Entrega final do projeto
 
-**Entregável(is) do PDF:** 26 (e consolidação dos 25 anteriores)  
-**Conteúdo previsto:** Matriz dos 26 entregáveis, apresentação final e checklist pré-entrega.
+**Status:** matriz e consolidação das etapas 06–16 preparadas (10/12/2026). A apresentação final continua dependente da revisão dos dados da Titans e dos activos visuais.
 
-**Status:** estrutura criada em 30/11/2026.
+- Matriz: `01_matriz_entregaveis/matriz_etapas_06_16.md`
+- Consolidação: `03_consolidacao/resumo_etapas_06_16.md`
+- Checklist: `04_checklist_pre_entrega/checklist_etapas_06_16.md`

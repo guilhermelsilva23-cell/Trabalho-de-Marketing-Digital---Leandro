@@ -92,3 +92,9 @@ Curtidas não são objetivo.
 - [ ] Criar o canal do YouTube só depois de dois vídeos prontos (Etapa 8)
 - [ ] Definir preço e prazo do diagnóstico antes de qualquer anúncio em vídeo
 - [ ] Definir a capacidade mensal antes de impulsionar V3
+
+## 8. Revisão de integração v2 (10/12/2026)
+
+Os vídeos passam a usar a mesma taxonomia de UTM e o mesmo CTA da campanha. Gravação, edição, autorização de imagens e revisão técnica continuam pendentes; visualização sem clique/lead é indicador secundário.
+
+**Ficheiros afectados:** `08_campanha_e_landing/01_campanha/campanha_digital.md` e `11_kpis_e_medicao/02_plano_de_medicao/plano_rastreamento.md`.

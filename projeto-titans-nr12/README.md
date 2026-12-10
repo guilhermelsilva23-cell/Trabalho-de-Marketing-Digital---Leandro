@@ -16,8 +16,6 @@ Documentação científica e empresarial do trabalho, organizada para virar arti
 | 10_apresentacao_comercial | Vendas | Etapa 15: deck comercial |
 | 11_kpis_e_medicao | Medição | Etapa 16: KPIs, rastreamento e painel |
 | 12_entrega_final | Entrega | Matriz dos 26 entregáveis e apresentação final |
-| 05_prompts_ferramentas | Ferramentas | Prompts e resultados do protótipo do site |
-| 06_conteudo_e_criativos | Execução | Calendário, posts finalizados, artes e roteiros de vídeo (Etapas 9 e 10) |
 
 Regra: nenhum número entra no texto final sem linha em 00_gestao/fontes_e_validacao.md.
 
@@ -32,3 +30,5 @@ Regra: nenhum número entra no texto final sem linha em 00_gestao/fontes_e_valid
 | **[C]** | Resultado de campanha própria (mídia paga) | Evidência real do projeto |
 
 Índice dos entregáveis: `00_gestao/matriz_entregaveis_26.md`. Esquema de pastas e ordem de desenvolvimento: `00_gestao/esquema_de_pastas.md`. Histórico da revisão das etapas 2–5: `00_gestao/registro_de_alteracoes_etapas_2_a_5_v4.md`.
+
+Revisão integrada das etapas 6–16: registos em `02_etapas/` e artefactos operacionais nas pastas `08_campanha_e_landing/`, `09_funil/`, `10_apresentacao_comercial/` e `11_kpis_e_medicao/`.

@@ -244,3 +244,9 @@ Nas semanas 1 a 4, publicar o mesmo tema em dois enquadramentos e comparar cliqu
 - [ ] Reatualizar a coleta de redes dos concorrentes (Etapa 3)
 - [ ] Confirmar se 1 h/mês de gravação é viável e como será a edição
 - [ ] Atualizar as Etapas 3 e 7 com o que mudou no site (conteúdo agora visível; NR-12 mais detalhada)
+
+## 15. Revisão de integração v2 (10/12/2026)
+
+O LinkedIn continua como canal orgânico prioritário e vitrine de validação; Google/Meta entram apenas na simulação da Etapa 11. Cada conteúdo deve conduzir a uma landing/WhatsApp com UTM e ser avaliado por lead qualificado, não por curtidas.
+
+**Ficheiros afectados:** `08_campanha_e_landing/01_campanha/campanha_digital.md` e `11_kpis_e_medicao/01_definicao_kpis/dicionario_kpis.md`.

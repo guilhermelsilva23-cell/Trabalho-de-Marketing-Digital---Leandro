@@ -1,6 +1,3 @@
 # Etapa 15 — Apresentação comercial
 
-**Entregável(is) do PDF:** 25  
-**Conteúdo previsto:** Deck de ~10 slides que um vendedor da Titans poderia usar amanhã.
-
-**Status:** estrutura criada em 30/11/2026.
+**Status:** [x] roteiro, notas e activos estruturados em v2, 10/12/2026. Deck visual final depende do logo, fotos, contactos, preço, prazo, capacidade e cases autorizados.
